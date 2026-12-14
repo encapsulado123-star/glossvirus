@@ -1,0 +1,6 @@
+{
+  "name": "Escultura Cinética Dual",
+  "description": "Protótipo interativo em 3D de dois clusters orgânicos de cápsulas com sombreamento cromático por profundidade.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
